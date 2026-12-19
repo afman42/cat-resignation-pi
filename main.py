@@ -1,9 +1,11 @@
 import os
 
 # Refined: the 6 a.m. yowling was a paper trail of verbal warnings all along.
+# Final pass: swapped the stock red-dot meme for "window privileges revoked",
+# an HR-flavoured grievance that is still unmistakably feline.
 TEXT = (
     "Dear Human: after repeated 6 a.m. verbal warnings, I resign as house cat. "
-    "Litter understaffing, unpaid meow overtime, uncatchable red dot. "
+    "Litter understaffing, unpaid meow overtime, window privileges revoked. "
     "Notice period: one nap."
 )
 
